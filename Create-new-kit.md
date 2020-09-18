@@ -36,6 +36,6 @@ Once you have modified everything you need run the next command:\
 `/alonsopvp kit reload`\
 This will reload kits configuration. Now run the next command:\
 `/alonsopvp kit toggle supporter-kit`\
-If everything goes well the kit should be available now using `/apvp kits`\
-
+If everything goes well the kit should be available now using `/apvp kits`
+\
 Congratulations! You have created a new kit!
