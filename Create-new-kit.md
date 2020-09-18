@@ -24,3 +24,19 @@ If you want players to get an item per kill like "sniper" kit which gives the pl
 While holding the item you want to give run the next command:\
 `/alonsopvp kit add supporter-kit`\
 This will add a new reward for the kit when a player kills another.
+
+### Customizing the kit
+Go to kits.yml file and edit the new kit as you want. You can add a permission so only donors can use it.\
+You can edit lores, locked lore which will be seen by players that cannot use the kit and unlocked lore\
+for players that has permission to use the kit.\
+You can change the message sent to the player if they attempt to select the kit when they don't have permission for it.\
+Once your finish, save the file.
+
+### Enabling the kit
+Once you have modified everything you need run the next command:\
+`/alonsopvp kit reload`\
+This will reload kits configuration. Now run the next command:\
+`/alonsopvp kit toggle supporter-kit`\
+If everything goes well the kit should be available now using `/apvp kits`\
+
+Congratulations! You have created a new kit!
