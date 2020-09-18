@@ -1,6 +1,6 @@
 ## Welcome to the AlonsoPvP wiki!
 
-![Logo](IMAGE)
+![Logo](https://i.imgur.com/TvTPjzV.png)
 
 # AlonsoPvP
 Add a new gamemode to your servers similar to the one in the well-known network!.
