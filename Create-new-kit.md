@@ -3,7 +3,7 @@ To create new kits you need to follow these steps.
 ### Before creating the kit
 You need to decide the identifier, the name, the icon and slot.\
 In this example the identifier will be `supporter-kit`.\
-The name will be `Supporter Kit` so we will use `Supporter_Kit` replacing spaces with underscore.\
+The name will be `Supporter Kit` so we will use `Supporter_Kit` replacing spaces with underscores.\
 The kit icon will be a diamond so we need to hold a diamond in our main hand.\
 The slot we will use for the icon will be slot 0 (The first slot)\
 \
