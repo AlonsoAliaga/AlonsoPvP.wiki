@@ -1,5 +1,5 @@
 ## How to create new kits?
-To create new kits you need to follow this steps.
+To create new kits you need to follow these steps.
 ### Before creating the kit
 You need to decide the identifier, the name, the icon and slot.\
 In this example the identifier will be `supporter-kit`.\
