@@ -1,6 +1,6 @@
 # DeveloperAPI
 ## Methods
-Access the api in the next package:\
+Access the api in the next package:
 ## `com.alonsoaliaga.alonsopvp.AlonsoPvPAPI`
 ### List<String> getAvailableKits()
 Returns list of available kits
