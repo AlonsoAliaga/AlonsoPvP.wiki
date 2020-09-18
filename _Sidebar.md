@@ -1,11 +1,11 @@
-+ [Home](https://github.com/AlonsoAliaga/AlonsoLevels/wiki)
++ [Home](https://github.com/AlonsoAliaga/AlonsoPvP/wiki)
 + [Resource](https://www.spigotmc.org/resources/X/)
 ## Getting started
-+ [Commands](https://github.com/AlonsoAliaga/PluginName/wiki/Commands)
-+ [Placeholders](https://github.com/AlonsoAliaga/PluginName/wiki/Placeholders)
-+ [Create new kit](https://github.com/AlonsoAliaga/PluginName/wiki/Create-new-kit)
-+ [Create new arena](https://github.com/AlonsoAliaga/PluginName/wiki/Create-new-arena)
-+ [Create new shop](https://github.com/AlonsoAliaga/PluginName/wiki/Create-new-shop)
++ [Commands](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Commands)
++ [Placeholders](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Placeholders)
++ [Create new kit](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-kit)
++ [Create new arena](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-arena)
++ [Create new shop](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-shop)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/X/)
 ## Plugin stats
