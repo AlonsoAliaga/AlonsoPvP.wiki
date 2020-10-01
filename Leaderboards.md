@@ -1,7 +1,9 @@
 # Leaderboards
 You can add leaderboards from AlonsoPvP if you install [**AlonsoLeaderboards**](https://www.spigotmc.org/resources/84267/)\
 \
-**To create leaderboard please read guide from AlonsoLeaderboards [HERE](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)**
+**To create leaderboard please read guide from AlonsoLeaderboards [HERE](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)**\
+\
+:warning: **Requires at least version 0.5-BETA**
 ## Available identifiers
 ### apvp-kills
 Leaderboard for players kills. It's ordered in decreasing, most kills to less kills.
