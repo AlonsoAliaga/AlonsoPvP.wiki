@@ -6,6 +6,7 @@
 + [Create new kit](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-kit)
 + [Create new arena](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-arena)
 + [Create new shop](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-shop)
++ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Leaderboards)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/84049/)
 ## Plugin stats
