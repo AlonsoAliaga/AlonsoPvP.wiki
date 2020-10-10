@@ -54,3 +54,12 @@ Returns remaining time before map change.\
 ### %alonsopvp_remaining_watch%
 Returns remaining time before map change in watch format.\
 **Example:** 10:03
+### %alonsopvp_kit_name%
+Returns active kit name.\
+**Example:** Supporter Kit
+### %alonsopvp_kit_identifier%
+Returns active kit identifire.\
+**Example:** supporter-kit
+### %alonsopvp_kit_displayname%
+Returns active kit displayname with color (If it has color).\
+**Example:** §6§lSupporter Kit
