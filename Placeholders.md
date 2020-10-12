@@ -63,3 +63,15 @@ Returns active kit identifire.\
 ### %alonsopvp_kit_displayname%
 Returns active kit displayname with color (If it has color).\
 **Example:** §6§lSupporter Kit
+### %alonsopvp_kit_displayname_fixed%
+Returns active kit displayname with color (If it has color) or placeholder.\
+**Example:** `§6§lSupporter Kit` or `%alonsopvp_kit_displayname_fixed%`
+### %alonsopvp_kit_players_KITIDENTIFIER%
+Returns amount of players with specified kit.\
+**Example:** 3
+### %alonsopvp_kit_prefix%
+Returns active kit prefix or defined string in config.\
+**Example:** `§6§lSup` or ` `
+### %alonsopvp_kit_prefix_fixed%
+Returns active kit prefix or placeholder.\
+**Example:** `§6§lSup` or `%alonsopvp_kit_prefix_fixed%`
