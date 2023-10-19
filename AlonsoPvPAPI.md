@@ -37,4 +37,4 @@ When player select a kit.
 ### MapRotateEvent
 When map changes.
 ### PlayerKillEvent
-When player kills other player. This is not fired if player suicides.
+When player kills other player. This is not fired if player suicides. (Disabled by default)
