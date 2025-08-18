@@ -1,17 +1,18 @@
-+ [Home](https://github.com/AlonsoAliaga/AlonsoFFA/wiki)
-+ [Resource](https://alonsoaliaga.com/AlonsoFFA/)
-## AlonsoPvP
-+ [Migrating from AlonsoPvP](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Migrate-from-AlonsoPvP)
++ [Home](https://github.com/AlonsoAliaga/AlonsoPvP/wiki)
++ [Resource](https://alonsoaliaga.com/AlonsoPvP/)
+## AlonsoFFA
++ [Migrating to AlonsoFFA](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Migrate-from-AlonsoPvP)
++ [AlonsoPvP vs AlonsoFFA](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoPvP-vs-AlonsoFFA)
 ## Getting started
-+ [Commands](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Commands)
-+ [Placeholders](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Placeholders)
-+ [Create new kit](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-kit)
-+ [Create new arena](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-arena)
-+ [Create new shop](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-shop)
-+ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Leaderboards)
++ [Commands](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Commands)
++ [Placeholders](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Placeholders)
++ [Create new kit](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-kit)
++ [Create new arena](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-arena)
++ [Create new shop](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-shop)
++ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Leaderboards)
 ## Features
-+ [Features list](https://alonsoaliaga.com/AlonsoFFA/)
++ [Features list](https://alonsoaliaga.com/AlonsoPvP/)
 ## Plugin stats
-+ [bStats](https://bstats.org/plugin/bukkit/AlonsoFFA/8885)
++ [bStats](https://bstats.org/plugin/bukkit/AlonsoPvP/8885)
 ## Developer API
-+ [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoFFAAPI)
++ [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/AlonsoPvPAPI)
