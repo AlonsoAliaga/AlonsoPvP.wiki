@@ -1,15 +1,17 @@
-+ [Home](https://github.com/AlonsoAliaga/AlonsoPvP/wiki)
-+ [Resource](https://www.spigotmc.org/resources/84049/)
++ [Home](https://github.com/AlonsoAliaga/AlonsoFFA/wiki)
++ [Resource](https://alonsoaliaga.com/AlonsoFFA/)
+## AlonsoPvP
++ [Migrating from AlonsoPvP](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Migrate-from-AlonsoPvP)
 ## Getting started
-+ [Commands](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Commands)
-+ [Placeholders](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Placeholders)
-+ [Create new kit](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-kit)
-+ [Create new arena](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-arena)
-+ [Create new shop](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Create-new-shop)
-+ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/Leaderboards)
++ [Commands](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Commands)
++ [Placeholders](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Placeholders)
++ [Create new kit](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-kit)
++ [Create new arena](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-arena)
++ [Create new shop](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Create-new-shop)
++ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Leaderboards)
 ## Features
-+ [Features list](https://www.spigotmc.org/resources/84049/)
++ [Features list](https://alonsoaliaga.com/AlonsoFFA/)
 ## Plugin stats
-+ [bStats](https://bstats.org/plugin/bukkit/AlonsoPvP/8885)
++ [bStats](https://bstats.org/plugin/bukkit/AlonsoFFA/8885)
 ## Developer API
-+ [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoPvP/wiki/AlonsoPvPAPI)
++ [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoFFAAPI)
