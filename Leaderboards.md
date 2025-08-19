@@ -10,6 +10,6 @@ Leaderboard for players kills. It's ordered in decreasing, most kills to less ki
 ### apvp-deaths
 Leaderboard for players deaths. It's ordered in decreasing, most deaths to less deaths.
 ### apvp-killstreak
-Leaderboard for players killstreak. It's ordered in decreasing, most killstreakto less killstreak. (Online players only)
+Leaderboard for players killstreak. It's ordered in decreasing, most killstreak to less killstreak. (Online players only)
 ### apvp-bkillstreak
 Leaderboard for players best killstreak. It's ordered in decreasing, most best killstreak to less best killstreak.
