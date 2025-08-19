@@ -1,6 +1,6 @@
 ## How to create new kits?
-To create new kits you need to follow these steps.
-### Before creating the kit
+### To create new kits you **MUST** to follow these steps.
+### Before creating the kit 💡
 You need to decide the identifier, the name, the icon and slot.\
 In this example the identifier will be `supporter-kit`.\
 The name will be `Supporter Kit` so we will use `Supporter_Kit` replacing spaces with underscores.\
@@ -34,12 +34,13 @@ Once your finish, save the file.
 
 ### 5️⃣ Enabling the kit
 Once you have modified everything you need run the next command:\
-`/alonsopvp kit reload`\
-\
+`/alonsopvp kit reload`
+
+
 This will reload kits configuration. Now run the next command:\
-`/alonsopvp kit toggle supporter-kit`\
-\
-If everything goes well the kit should be available now using `/apvp kits`
-\
-\
-Congratulations! You have created a new kit!
+`/alonsopvp kit toggle supporter-kit`
+
+
+If everything goes well the kit should be available now using `/apvp kits`\
+
+## 🎉 Congratulations! You have created a new kit! 🪅
