@@ -29,6 +29,6 @@ You can go to shop.yml file and edit lore, permissions and more.\
 Once you are done, save file.
 ### Enabling the shop
 Once the file has been save, run the next command:\
-`/alonsopvp shops reload`\
-\
+`/alonsopvp shops reload`
+
 > 🎉 Congratulations! Shop is now enabled and should be available with `/apvp shop` 🪅
