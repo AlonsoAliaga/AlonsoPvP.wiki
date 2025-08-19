@@ -23,7 +23,7 @@ The item will be used as spawn icon, you can add more spawns!\
 If you want to override an old spawn, simply hold the new item in hand and type the command again.
 ### Enabling the arena
 Once you have selected all spawns you want, run the next command:\
-`/alonsopvp arena toggle developer-map`\
+`/alonsopvp arena toggle developer-map`
 
 > 🎉 Congratulations! You have created a new map! 🪅
 
