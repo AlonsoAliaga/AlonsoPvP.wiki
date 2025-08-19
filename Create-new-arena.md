@@ -9,7 +9,7 @@ And we decide it will have `elytra mode` enabled, so we use `true`\
 
 > ⚠️ **Note: Don't use color nodes. It's not supported.**
 ### Creating the empty arena
-Go to the spawn location (the main spawn) and run the next command:
+Go to the spawn location (the main spawn) and run the next command:\
 `/alonsopvp arena create developer-map Developer_Map true`
 ### Selecting spawn locations
 As in the original plugin, we can select different spawns with a unique icon.\
